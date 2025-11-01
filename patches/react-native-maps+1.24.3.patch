@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-native-maps/src/createFabricMap.tsx b/node_modules/react-native-maps/src/createFabricMap.tsx
+index 1234567..abcdefg 100644
+--- a/node_modules/react-native-maps/src/createFabricMap.tsx
++++ b/node_modules/react-native-maps/src/createFabricMap.tsx
+@@ -45,7 +45,7 @@ export interface FabricMapHandle {
+ const createFabricMap = (ViewComponent: React.ComponentType, Commands: any) => {
+   return forwardRef<FabricMapHandle | null, FabricMapViewProps>(
+     (props, ref) => {
+-      const fabricRef = useRef<React.ElementRef<typeof ViewComponent>>(null);
++      const fabricRef = useRef<any>(null);
+
+       useImperativeHandle(ref, () => ({
+         async getMarkersFrames(onlyVisible: boolean) {
